@@ -8,6 +8,7 @@
 2. 搜索 Inline Suggest。
 3. 取消勾选 Editor: Inline Suggest Enabled。
 4. 再搜索 Next Edit Suggestions，如果已开启，也将其关闭。
+
 写法	类型
 32	int
 32.0	double
@@ -23,9 +24,9 @@ int main()
 
     scanf("%f",&Degrees_Fahrenheit);
 
-    Degrees_Celsius = (Degrees_Fahrenheit - CONVERSION_CONSTANT) * CONVERSION_COEFFICIENT ;
+    Degrees_Celsius = (Degrees_Fahrenheit - CONVERSION_CONSTANT) * CONVERSION_COEFFICIENT;
 
-    printf("The Degrees temperature is %.1f",Degrees_Celsius);
+    printf("The Degrees temperature is %.1f\n", Degrees_Celsius);
 
     return 0;
 }
