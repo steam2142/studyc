@@ -22,7 +22,7 @@
 				"kind": "build",
 				"isDefault": true
 			},
-			"detail": "编译器: K:\\MSYS2\\ucrt64\\bin\\gcc.exe"
+			"detail": "使用 MSYS2 UCRT64 GCC 编译当前 C 文件，并在同目录生成可执行文件"
 		}
 	]
 }
